@@ -1,0 +1,9 @@
+pytest
+requests
+pytest-xdist
+pytest-bdd
+behave
+freezegun
+tenacity
+python-dotenv
+allure-pytest
